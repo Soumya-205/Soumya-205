@@ -6,6 +6,11 @@ I build AI-powered applications-from RAG pipelines and LLM-based recommenders to
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/soumyashradha)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:soumyashradha449@gmail.com)
 
+### My portfolio
+
+**Live site:** https://soumya-205.github.io/Portfolio/
+
+[![Soumya Shradha's portfolio website](https://raw.githubusercontent.com/Soumya-205/Portfolio/main/docs/home.png)](https://soumya-205.github.io/Portfolio/)
 ---
 
 ### What I've built
