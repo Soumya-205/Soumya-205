@@ -2,7 +2,7 @@
 
 I build AI-powered applications-from RAG pipelines and LLM-based recommenders to conversational agents for real-world problems—while leveraging data science, machine learning, and analytics to create intelligent, data-driven solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumya-shradha-164443327)
+[![LinkedIn](https://www.linkedin.com/in/soumyashradha/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/soumyashradha)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:soumyashradha449@gmail.com)
 
